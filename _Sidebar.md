@@ -1,1 +1,1 @@
-Test
+Test sidebar, add details
